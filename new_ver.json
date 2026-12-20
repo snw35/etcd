@@ -2,13 +2,13 @@
   "version": 2,
   "data": {
     "BASE": {
-      "version": "3.25.0"
+      "version": "3.25.1"
     },
     "ETCD": {
-      "version": "3.7.4",
-      "gitref": "refs/tags/v3.7.4",
-      "revision": "09cbd4bd1a4dcffc20c051393b02bb39a5ddf8ae",
-      "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.4"
+      "version": "3.7.5",
+      "gitref": "refs/tags/v3.7.5",
+      "revision": "798f159bbf658bf556149e6c34105e59568f369a",
+      "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.5"
     }
   }
 }
